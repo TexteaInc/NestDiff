@@ -1,0 +1,49 @@
+{
+  "book_id": "book_001",
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "publication_year": 1925,
+  "genre": "Classic American Fiction",
+  "summary": {
+    "main_theme": "The decay of the American Dream",
+    "setting": "West Egg, Long Island during the Jazz Age",
+    "protagonist": "Nick Carraway",
+    "plot_summary": "A bond trader moves to Long Island and befriends his enigmatic neighbor Jay Gatsby, who hosts extravagant parties to attract his former lover Daisy."
+  },
+  "characters": [
+    {
+      "name": "Jay Gatsby",
+      "role": "main character",
+      "description": "Rich mysterious figure fixated on his past",
+      "fate": "dies tragically"
+    },
+    {
+      "name": "Daisy Buchanan",
+      "role": "love interest",
+      "description": "Charming but superficial wealthy woman",
+      "fate": "stays with Tom"
+    },
+    {
+      "name": "Nick Carraway",
+      "role": "narrator",
+      "description": "Thoughtful Midwestern observer",
+      "fate": "departs for the Midwest"
+    }
+  ],
+  "themes": [
+    "Wealth and moral corruption",
+    "The futility of trying to recreate the past",
+    "Class distinctions in America",
+    "The emptiness of high society"
+  ],
+  "critical_reception": {
+    "initial_sales": "disappointing",
+    "current_status": "masterpiece of American literature",
+    "adaptations": ["several movies", "theatrical productions", "musical adaptations"]
+  },
+  "symbolic_elements": {
+    "green_light": "yearning and nostalgia for what was lost",
+    "eyes_of_tj_eckleburg": "spiritual barrenness and ethical decline",
+    "valley_of_ashes": "social and moral wasteland"
+  }
+}

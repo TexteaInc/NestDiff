@@ -1,0 +1,49 @@
+{
+  "book_id": "book_001",
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "publication_year": 1925,
+  "genre": "American Literature",
+  "summary": {
+    "main_theme": "The decline of the American Dream",
+    "setting": "Long Island, New York in the 1920s",
+    "protagonist": "Nick Carraway",
+    "plot_summary": "A young bond salesman becomes neighbor to the mysterious millionaire Jay Gatsby, who throws lavish parties hoping to win back his lost love Daisy Buchanan."
+  },
+  "characters": [
+    {
+      "name": "Jay Gatsby",
+      "role": "protagonist",
+      "description": "Wealthy mysterious man obsessed with the past",
+      "fate": "tragic death"
+    },
+    {
+      "name": "Daisy Buchanan",
+      "role": "love interest",
+      "description": "Beautiful but shallow socialite",
+      "fate": "returns to husband"
+    },
+    {
+      "name": "Nick Carraway",
+      "role": "narrator",
+      "description": "Observant young man from the Midwest",
+      "fate": "leaves New York"
+    }
+  ],
+  "themes": [
+    "The corruption of wealth",
+    "The impossibility of recapturing the past",
+    "Social class divisions",
+    "The hollowness of the upper class"
+  ],
+  "critical_reception": {
+    "initial_sales": "poor",
+    "current_status": "American classic",
+    "adaptations": ["multiple films", "stage plays", "operas"]
+  },
+  "symbolic_elements": {
+    "green_light": "hope and longing for the past",
+    "eyes_of_tj_eckleburg": "moral decay and spiritual emptiness",
+    "valley_of_ashes": "moral and social decay"
+  }
+}
